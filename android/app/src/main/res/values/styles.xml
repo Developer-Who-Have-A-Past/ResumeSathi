@@ -1,0 +1,7 @@
+<resources>
+    <style name="App" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">#0f6b57</item>
+    </style>
+</resources>
